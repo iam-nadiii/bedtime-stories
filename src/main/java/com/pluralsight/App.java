@@ -16,10 +16,10 @@ public class App {
 
             System.out.print("=== Menu ===\n" +
                     "1. Goldilocks and the Three Bears\n" +
-                    "2. Employees List\n" +
-                    "3. Hansel and Gretel\n" +
-                    "4. Inventory\n" +
-                    "5. Mary had a little lamb\n" +
+
+                    "2. Hansel and Gretel\n" +
+
+                    "3. Mary had a little lamb\n" +
                     "Enter a number to choose from the list above: ");
 
 
@@ -29,10 +29,10 @@ public class App {
 
             switch (userChoice) {
                 case 1 -> fileName = "goldilocks.txt";
-                case 2 -> fileName = "employees.csv";
-                case 3 -> fileName = "hansel_and_gretel.txt";
-                case 4 -> fileName = "inventory.csv";
-                case 5 -> fileName = "mary_had_a_little_lamb.txt";
+
+                case 2 -> fileName = "hansel_and_gretel.txt";
+
+                case 3 -> fileName = "mary_had_a_little_lamb.txt";
                 default -> System.out.println("Error! Please enter a number between 1 and 5");
             }
             String input;
